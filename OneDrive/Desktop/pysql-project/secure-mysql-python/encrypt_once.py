@@ -14,9 +14,8 @@ def encrypt_password(password):
 
 if __name__ == "__main__":
     # Uncomment if running for the first time
-    generate_key()
+    # generate_key()
 
     # Replace with your real MySQL root password
     encrypt_password("This is my secret password!")
 
-    
